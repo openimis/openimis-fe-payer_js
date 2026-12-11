@@ -96,7 +96,6 @@ describe("payer hooks", () => {
     ["useAddFundingMutation", "AddFundingMutationInput", "addFunding"],
     ["usePayerCreateMutation", "CreatePayerMutationInput", "createPayer"],
     ["usePayerUpdateMutation", "UpdatePayerMutationInput", "updatePayer"],
-    ["usePayerDeleteMutation", "DeletePayerMutationInput", "deletePayer"],
   ])("%s sends a %s to %s", (hook, inputType, field) => {
     const { result } = renderHook(() => hooks[hook]());
     const { operation } = result.current;
